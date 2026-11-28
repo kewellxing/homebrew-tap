@@ -2,8 +2,7 @@ cask "hifi-x-player" do
   version "1.2.3"
   sha256 "1036ba73f469b9d65942c394fa3b237b71a7ddd2655af384bd679e437c82ff27"
 
-  url "https://github.com/kewellxing/hifi-x-player/releases/download/v#{version}/HiFiXPlayer-#{version}-universal.dmg",
-      verified: "github.com/kewellxing/hifi-x-player/"
+  url "https://github.com/kewellxing/hifi-x-player/releases/download/v#{version}/HiFiXPlayer-#{version}-universal.dmg"
   name "HIFI X Player"
   desc "Verifiable bit-perfect local Hi-Fi music player with Core Audio Hog Mode"
   homepage "https://www.hifixplayer.com/"
@@ -13,7 +12,7 @@ cask "hifi-x-player" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "HIFI X Player.app"
 
