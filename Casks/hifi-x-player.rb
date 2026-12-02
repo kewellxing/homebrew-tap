@@ -1,6 +1,6 @@
 cask "hifi-x-player" do
-  version "1.2.3"
-  sha256 "1036ba73f469b9d65942c394fa3b237b71a7ddd2655af384bd679e437c82ff27"
+  version "1.2.4"
+  sha256 "ecaa67d05abe5bdbd3fd6c24b3883ad079c6a59271564f5e909941e27a9eb285"
 
   url "https://github.com/kewellxing/hifi-x-player/releases/download/v#{version}/HiFiXPlayer-#{version}-universal.dmg"
   name "HIFI X Player"
